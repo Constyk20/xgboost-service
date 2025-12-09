@@ -11,7 +11,7 @@ app = FastAPI(
 )
 
 # CHANGE ONLY THIS LINE IN EACH SERVICE
-MODEL_PATH = "../models/xgboost_model.pkl"  # ← change in other folders!
+MODEL_PATH = "xgboost_model.pkl"  # ← change in other folders!
 
 model = joblib.load(MODEL_PATH)
 
